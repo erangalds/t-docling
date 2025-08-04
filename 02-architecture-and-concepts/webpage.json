@@ -1,0 +1,3143 @@
+{
+    "schema_name": "DoclingDocument",
+    "version": "1.5.0",
+    "name": "gettingstarted",
+    "origin": {
+        "mimetype": "text/html",
+        "binary_hash": 12986761843266510626,
+        "filename": "gettingstarted"
+    },
+    "furniture": {
+        "self_ref": "#/furniture",
+        "children": [],
+        "content_layer": "furniture",
+        "name": "_root_",
+        "label": "unspecified"
+    },
+    "body": {
+        "self_ref": "#/body",
+        "children": [
+            {
+                "$ref": "#/texts/0"
+            },
+            {
+                "$ref": "#/groups/0"
+            },
+            {
+                "$ref": "#/texts/7"
+            },
+            {
+                "$ref": "#/texts/78"
+            },
+            {
+                "$ref": "#/texts/80"
+            },
+            {
+                "$ref": "#/texts/82"
+            },
+            {
+                "$ref": "#/texts/86"
+            },
+            {
+                "$ref": "#/texts/88"
+            },
+            {
+                "$ref": "#/texts/90"
+            }
+        ],
+        "content_layer": "body",
+        "name": "_root_",
+        "label": "unspecified"
+    },
+    "groups": [
+        {
+            "self_ref": "#/groups/0",
+            "parent": {
+                "$ref": "#/body"
+            },
+            "children": [
+                {
+                    "$ref": "#/texts/1"
+                },
+                {
+                    "$ref": "#/texts/2"
+                },
+                {
+                    "$ref": "#/texts/3"
+                },
+                {
+                    "$ref": "#/texts/4"
+                },
+                {
+                    "$ref": "#/texts/5"
+                },
+                {
+                    "$ref": "#/texts/6"
+                }
+            ],
+            "content_layer": "furniture",
+            "name": "list",
+            "label": "list"
+        },
+        {
+            "self_ref": "#/groups/1",
+            "parent": {
+                "$ref": "#/texts/7"
+            },
+            "children": [
+                {
+                    "$ref": "#/texts/8"
+                }
+            ],
+            "content_layer": "body",
+            "name": "list",
+            "label": "list"
+        },
+        {
+            "self_ref": "#/groups/2",
+            "parent": {
+                "$ref": "#/texts/8"
+            },
+            "children": [
+                {
+                    "$ref": "#/texts/9"
+                },
+                {
+                    "$ref": "#/texts/10"
+                },
+                {
+                    "$ref": "#/texts/11"
+                }
+            ],
+            "content_layer": "body",
+            "name": "list",
+            "label": "list"
+        },
+        {
+            "self_ref": "#/groups/3",
+            "parent": {
+                "$ref": "#/texts/7"
+            },
+            "children": [
+                {
+                    "$ref": "#/texts/12"
+                }
+            ],
+            "content_layer": "body",
+            "name": "list",
+            "label": "list"
+        },
+        {
+            "self_ref": "#/groups/4",
+            "parent": {
+                "$ref": "#/texts/12"
+            },
+            "children": [
+                {
+                    "$ref": "#/texts/13"
+                },
+                {
+                    "$ref": "#/texts/14"
+                },
+                {
+                    "$ref": "#/texts/15"
+                },
+                {
+                    "$ref": "#/texts/16"
+                }
+            ],
+            "content_layer": "body",
+            "name": "list",
+            "label": "list"
+        },
+        {
+            "self_ref": "#/groups/5",
+            "parent": {
+                "$ref": "#/texts/7"
+            },
+            "children": [
+                {
+                    "$ref": "#/texts/17"
+                },
+                {
+                    "$ref": "#/texts/23"
+                },
+                {
+                    "$ref": "#/texts/31"
+                },
+                {
+                    "$ref": "#/texts/41"
+                },
+                {
+                    "$ref": "#/texts/55"
+                },
+                {
+                    "$ref": "#/texts/63"
+                },
+                {
+                    "$ref": "#/texts/69"
+                }
+            ],
+            "content_layer": "body",
+            "name": "list",
+            "label": "list"
+        },
+        {
+            "self_ref": "#/groups/6",
+            "parent": {
+                "$ref": "#/texts/17"
+            },
+            "children": [
+                {
+                    "$ref": "#/texts/18"
+                },
+                {
+                    "$ref": "#/texts/19"
+                },
+                {
+                    "$ref": "#/texts/20"
+                },
+                {
+                    "$ref": "#/texts/21"
+                },
+                {
+                    "$ref": "#/texts/22"
+                }
+            ],
+            "content_layer": "body",
+            "name": "list",
+            "label": "list"
+        },
+        {
+            "self_ref": "#/groups/7",
+            "parent": {
+                "$ref": "#/texts/23"
+            },
+            "children": [
+                {
+                    "$ref": "#/texts/24"
+                },
+                {
+                    "$ref": "#/texts/25"
+                },
+                {
+                    "$ref": "#/texts/26"
+                },
+                {
+                    "$ref": "#/texts/27"
+                },
+                {
+                    "$ref": "#/texts/28"
+                },
+                {
+                    "$ref": "#/texts/29"
+                },
+                {
+                    "$ref": "#/texts/30"
+                }
+            ],
+            "content_layer": "body",
+            "name": "list",
+            "label": "list"
+        },
+        {
+            "self_ref": "#/groups/8",
+            "parent": {
+                "$ref": "#/texts/31"
+            },
+            "children": [
+                {
+                    "$ref": "#/texts/32"
+                },
+                {
+                    "$ref": "#/texts/33"
+                },
+                {
+                    "$ref": "#/texts/34"
+                },
+                {
+                    "$ref": "#/texts/35"
+                },
+                {
+                    "$ref": "#/texts/36"
+                },
+                {
+                    "$ref": "#/texts/37"
+                },
+                {
+                    "$ref": "#/texts/38"
+                },
+                {
+                    "$ref": "#/texts/39"
+                },
+                {
+                    "$ref": "#/texts/40"
+                }
+            ],
+            "content_layer": "body",
+            "name": "list",
+            "label": "list"
+        },
+        {
+            "self_ref": "#/groups/9",
+            "parent": {
+                "$ref": "#/texts/41"
+            },
+            "children": [
+                {
+                    "$ref": "#/texts/42"
+                },
+                {
+                    "$ref": "#/texts/43"
+                },
+                {
+                    "$ref": "#/texts/44"
+                },
+                {
+                    "$ref": "#/texts/45"
+                },
+                {
+                    "$ref": "#/texts/46"
+                },
+                {
+                    "$ref": "#/texts/47"
+                },
+                {
+                    "$ref": "#/texts/48"
+                },
+                {
+                    "$ref": "#/texts/49"
+                },
+                {
+                    "$ref": "#/texts/50"
+                },
+                {
+                    "$ref": "#/texts/51"
+                },
+                {
+                    "$ref": "#/texts/52"
+                },
+                {
+                    "$ref": "#/texts/53"
+                },
+                {
+                    "$ref": "#/texts/54"
+                }
+            ],
+            "content_layer": "body",
+            "name": "list",
+            "label": "list"
+        },
+        {
+            "self_ref": "#/groups/10",
+            "parent": {
+                "$ref": "#/texts/55"
+            },
+            "children": [
+                {
+                    "$ref": "#/texts/56"
+                },
+                {
+                    "$ref": "#/texts/57"
+                },
+                {
+                    "$ref": "#/texts/58"
+                },
+                {
+                    "$ref": "#/texts/59"
+                },
+                {
+                    "$ref": "#/texts/60"
+                },
+                {
+                    "$ref": "#/texts/61"
+                },
+                {
+                    "$ref": "#/texts/62"
+                }
+            ],
+            "content_layer": "body",
+            "name": "list",
+            "label": "list"
+        },
+        {
+            "self_ref": "#/groups/11",
+            "parent": {
+                "$ref": "#/texts/63"
+            },
+            "children": [
+                {
+                    "$ref": "#/texts/64"
+                },
+                {
+                    "$ref": "#/texts/65"
+                },
+                {
+                    "$ref": "#/texts/66"
+                },
+                {
+                    "$ref": "#/texts/67"
+                },
+                {
+                    "$ref": "#/texts/68"
+                }
+            ],
+            "content_layer": "body",
+            "name": "list",
+            "label": "list"
+        },
+        {
+            "self_ref": "#/groups/12",
+            "parent": {
+                "$ref": "#/texts/69"
+            },
+            "children": [
+                {
+                    "$ref": "#/texts/70"
+                },
+                {
+                    "$ref": "#/texts/71"
+                },
+                {
+                    "$ref": "#/texts/72"
+                },
+                {
+                    "$ref": "#/texts/73"
+                },
+                {
+                    "$ref": "#/texts/74"
+                }
+            ],
+            "content_layer": "body",
+            "name": "list",
+            "label": "list"
+        },
+        {
+            "self_ref": "#/groups/13",
+            "parent": {
+                "$ref": "#/texts/7"
+            },
+            "children": [
+                {
+                    "$ref": "#/texts/75"
+                },
+                {
+                    "$ref": "#/texts/76"
+                },
+                {
+                    "$ref": "#/texts/77"
+                }
+            ],
+            "content_layer": "body",
+            "name": "list",
+            "label": "list"
+        },
+        {
+            "self_ref": "#/groups/14",
+            "parent": {
+                "$ref": "#/texts/90"
+            },
+            "children": [
+                {
+                    "$ref": "#/texts/92"
+                }
+            ],
+            "content_layer": "body",
+            "name": "header-2",
+            "label": "section"
+        },
+        {
+            "self_ref": "#/groups/15",
+            "parent": {
+                "$ref": "#/texts/92"
+            },
+            "children": [
+                {
+                    "$ref": "#/texts/94"
+                },
+                {
+                    "$ref": "#/texts/100"
+                },
+                {
+                    "$ref": "#/texts/108"
+                },
+                {
+                    "$ref": "#/texts/118"
+                },
+                {
+                    "$ref": "#/texts/132"
+                },
+                {
+                    "$ref": "#/texts/140"
+                },
+                {
+                    "$ref": "#/texts/146"
+                },
+                {
+                    "$ref": "#/texts/152"
+                }
+            ],
+            "content_layer": "body",
+            "name": "list",
+            "label": "list"
+        },
+        {
+            "self_ref": "#/groups/16",
+            "parent": {
+                "$ref": "#/texts/94"
+            },
+            "children": [
+                {
+                    "$ref": "#/texts/95"
+                },
+                {
+                    "$ref": "#/texts/96"
+                },
+                {
+                    "$ref": "#/texts/97"
+                },
+                {
+                    "$ref": "#/texts/98"
+                },
+                {
+                    "$ref": "#/texts/99"
+                }
+            ],
+            "content_layer": "body",
+            "name": "list",
+            "label": "list"
+        },
+        {
+            "self_ref": "#/groups/17",
+            "parent": {
+                "$ref": "#/texts/100"
+            },
+            "children": [
+                {
+                    "$ref": "#/texts/101"
+                },
+                {
+                    "$ref": "#/texts/102"
+                },
+                {
+                    "$ref": "#/texts/103"
+                },
+                {
+                    "$ref": "#/texts/104"
+                },
+                {
+                    "$ref": "#/texts/105"
+                },
+                {
+                    "$ref": "#/texts/106"
+                },
+                {
+                    "$ref": "#/texts/107"
+                }
+            ],
+            "content_layer": "body",
+            "name": "list",
+            "label": "list"
+        },
+        {
+            "self_ref": "#/groups/18",
+            "parent": {
+                "$ref": "#/texts/108"
+            },
+            "children": [
+                {
+                    "$ref": "#/texts/109"
+                },
+                {
+                    "$ref": "#/texts/110"
+                },
+                {
+                    "$ref": "#/texts/111"
+                },
+                {
+                    "$ref": "#/texts/112"
+                },
+                {
+                    "$ref": "#/texts/113"
+                },
+                {
+                    "$ref": "#/texts/114"
+                },
+                {
+                    "$ref": "#/texts/115"
+                },
+                {
+                    "$ref": "#/texts/116"
+                },
+                {
+                    "$ref": "#/texts/117"
+                }
+            ],
+            "content_layer": "body",
+            "name": "list",
+            "label": "list"
+        },
+        {
+            "self_ref": "#/groups/19",
+            "parent": {
+                "$ref": "#/texts/118"
+            },
+            "children": [
+                {
+                    "$ref": "#/texts/119"
+                },
+                {
+                    "$ref": "#/texts/120"
+                },
+                {
+                    "$ref": "#/texts/121"
+                },
+                {
+                    "$ref": "#/texts/122"
+                },
+                {
+                    "$ref": "#/texts/123"
+                },
+                {
+                    "$ref": "#/texts/124"
+                },
+                {
+                    "$ref": "#/texts/125"
+                },
+                {
+                    "$ref": "#/texts/126"
+                },
+                {
+                    "$ref": "#/texts/127"
+                },
+                {
+                    "$ref": "#/texts/128"
+                },
+                {
+                    "$ref": "#/texts/129"
+                },
+                {
+                    "$ref": "#/texts/130"
+                },
+                {
+                    "$ref": "#/texts/131"
+                }
+            ],
+            "content_layer": "body",
+            "name": "list",
+            "label": "list"
+        },
+        {
+            "self_ref": "#/groups/20",
+            "parent": {
+                "$ref": "#/texts/132"
+            },
+            "children": [
+                {
+                    "$ref": "#/texts/133"
+                },
+                {
+                    "$ref": "#/texts/134"
+                },
+                {
+                    "$ref": "#/texts/135"
+                },
+                {
+                    "$ref": "#/texts/136"
+                },
+                {
+                    "$ref": "#/texts/137"
+                },
+                {
+                    "$ref": "#/texts/138"
+                },
+                {
+                    "$ref": "#/texts/139"
+                }
+            ],
+            "content_layer": "body",
+            "name": "list",
+            "label": "list"
+        },
+        {
+            "self_ref": "#/groups/21",
+            "parent": {
+                "$ref": "#/texts/140"
+            },
+            "children": [
+                {
+                    "$ref": "#/texts/141"
+                },
+                {
+                    "$ref": "#/texts/142"
+                },
+                {
+                    "$ref": "#/texts/143"
+                },
+                {
+                    "$ref": "#/texts/144"
+                },
+                {
+                    "$ref": "#/texts/145"
+                }
+            ],
+            "content_layer": "body",
+            "name": "list",
+            "label": "list"
+        },
+        {
+            "self_ref": "#/groups/22",
+            "parent": {
+                "$ref": "#/texts/146"
+            },
+            "children": [
+                {
+                    "$ref": "#/texts/147"
+                },
+                {
+                    "$ref": "#/texts/148"
+                },
+                {
+                    "$ref": "#/texts/149"
+                },
+                {
+                    "$ref": "#/texts/150"
+                },
+                {
+                    "$ref": "#/texts/151"
+                }
+            ],
+            "content_layer": "body",
+            "name": "list",
+            "label": "list"
+        },
+        {
+            "self_ref": "#/groups/23",
+            "parent": {
+                "$ref": "#/texts/152"
+            },
+            "children": [
+                {
+                    "$ref": "#/texts/153"
+                },
+                {
+                    "$ref": "#/texts/154"
+                },
+                {
+                    "$ref": "#/texts/155"
+                },
+                {
+                    "$ref": "#/texts/156"
+                },
+                {
+                    "$ref": "#/texts/157"
+                }
+            ],
+            "content_layer": "body",
+            "name": "list",
+            "label": "list"
+        },
+        {
+            "self_ref": "#/groups/24",
+            "parent": {
+                "$ref": "#/texts/92"
+            },
+            "children": [
+                {
+                    "$ref": "#/texts/158"
+                },
+                {
+                    "$ref": "#/texts/159"
+                },
+                {
+                    "$ref": "#/texts/160"
+                },
+                {
+                    "$ref": "#/texts/161"
+                }
+            ],
+            "content_layer": "body",
+            "name": "list",
+            "label": "list"
+        }
+    ],
+    "texts": [
+        {
+            "self_ref": "#/texts/0",
+            "parent": {
+                "$ref": "#/body"
+            },
+            "children": [],
+            "content_layer": "furniture",
+            "label": "text",
+            "prov": [],
+            "orig": "Notice: While JavaScript is not essential for this website, your interaction with the content will be limited. Please turn JavaScript on for the full experience.",
+            "text": "Notice: While JavaScript is not essential for this website, your interaction with the content will be limited. Please turn JavaScript on for the full experience."
+        },
+        {
+            "self_ref": "#/texts/1",
+            "parent": {
+                "$ref": "#/groups/0"
+            },
+            "children": [],
+            "content_layer": "furniture",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Python",
+            "text": "Python",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/2",
+            "parent": {
+                "$ref": "#/groups/0"
+            },
+            "children": [],
+            "content_layer": "furniture",
+            "label": "list_item",
+            "prov": [],
+            "orig": "PSF",
+            "text": "PSF",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/3",
+            "parent": {
+                "$ref": "#/groups/0"
+            },
+            "children": [],
+            "content_layer": "furniture",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Docs",
+            "text": "Docs",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/4",
+            "parent": {
+                "$ref": "#/groups/0"
+            },
+            "children": [],
+            "content_layer": "furniture",
+            "label": "list_item",
+            "prov": [],
+            "orig": "PyPI",
+            "text": "PyPI",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/5",
+            "parent": {
+                "$ref": "#/groups/0"
+            },
+            "children": [],
+            "content_layer": "furniture",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Jobs",
+            "text": "Jobs",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/6",
+            "parent": {
+                "$ref": "#/groups/0"
+            },
+            "children": [],
+            "content_layer": "furniture",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Community",
+            "text": "Community",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/7",
+            "parent": {
+                "$ref": "#/body"
+            },
+            "children": [
+                {
+                    "$ref": "#/groups/1"
+                },
+                {
+                    "$ref": "#/groups/3"
+                },
+                {
+                    "$ref": "#/groups/5"
+                },
+                {
+                    "$ref": "#/groups/13"
+                }
+            ],
+            "content_layer": "body",
+            "label": "title",
+            "prov": [],
+            "orig": "",
+            "text": ""
+        },
+        {
+            "self_ref": "#/texts/8",
+            "parent": {
+                "$ref": "#/groups/1"
+            },
+            "children": [
+                {
+                    "$ref": "#/groups/2"
+                }
+            ],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "A A",
+            "text": "A A",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/9",
+            "parent": {
+                "$ref": "#/groups/2"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Smaller",
+            "text": "Smaller",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/10",
+            "parent": {
+                "$ref": "#/groups/2"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Larger",
+            "text": "Larger",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/11",
+            "parent": {
+                "$ref": "#/groups/2"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Reset",
+            "text": "Reset",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/12",
+            "parent": {
+                "$ref": "#/groups/3"
+            },
+            "children": [
+                {
+                    "$ref": "#/groups/4"
+                }
+            ],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Socialize",
+            "text": "Socialize",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/13",
+            "parent": {
+                "$ref": "#/groups/4"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "LinkedIn",
+            "text": "LinkedIn",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/14",
+            "parent": {
+                "$ref": "#/groups/4"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Mastodon",
+            "text": "Mastodon",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/15",
+            "parent": {
+                "$ref": "#/groups/4"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Chat on IRC",
+            "text": "Chat on IRC",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/16",
+            "parent": {
+                "$ref": "#/groups/4"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Twitter",
+            "text": "Twitter",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/17",
+            "parent": {
+                "$ref": "#/groups/5"
+            },
+            "children": [
+                {
+                    "$ref": "#/groups/6"
+                }
+            ],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "About",
+            "text": "About",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/18",
+            "parent": {
+                "$ref": "#/groups/6"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Applications",
+            "text": "Applications",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/19",
+            "parent": {
+                "$ref": "#/groups/6"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Quotes",
+            "text": "Quotes",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/20",
+            "parent": {
+                "$ref": "#/groups/6"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Getting Started",
+            "text": "Getting Started",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/21",
+            "parent": {
+                "$ref": "#/groups/6"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Help",
+            "text": "Help",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/22",
+            "parent": {
+                "$ref": "#/groups/6"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Python Brochure",
+            "text": "Python Brochure",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/23",
+            "parent": {
+                "$ref": "#/groups/5"
+            },
+            "children": [
+                {
+                    "$ref": "#/groups/7"
+                }
+            ],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Downloads",
+            "text": "Downloads",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/24",
+            "parent": {
+                "$ref": "#/groups/7"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "All releases",
+            "text": "All releases",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/25",
+            "parent": {
+                "$ref": "#/groups/7"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Source code",
+            "text": "Source code",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/26",
+            "parent": {
+                "$ref": "#/groups/7"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Windows",
+            "text": "Windows",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/27",
+            "parent": {
+                "$ref": "#/groups/7"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "macOS",
+            "text": "macOS",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/28",
+            "parent": {
+                "$ref": "#/groups/7"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Other Platforms",
+            "text": "Other Platforms",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/29",
+            "parent": {
+                "$ref": "#/groups/7"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "License",
+            "text": "License",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/30",
+            "parent": {
+                "$ref": "#/groups/7"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Alternative Implementations",
+            "text": "Alternative Implementations",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/31",
+            "parent": {
+                "$ref": "#/groups/5"
+            },
+            "children": [
+                {
+                    "$ref": "#/groups/8"
+                }
+            ],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Documentation",
+            "text": "Documentation",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/32",
+            "parent": {
+                "$ref": "#/groups/8"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Docs",
+            "text": "Docs",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/33",
+            "parent": {
+                "$ref": "#/groups/8"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Audio/Visual Talks",
+            "text": "Audio/Visual Talks",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/34",
+            "parent": {
+                "$ref": "#/groups/8"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Beginner's Guide",
+            "text": "Beginner's Guide",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/35",
+            "parent": {
+                "$ref": "#/groups/8"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Developer's Guide",
+            "text": "Developer's Guide",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/36",
+            "parent": {
+                "$ref": "#/groups/8"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "FAQ",
+            "text": "FAQ",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/37",
+            "parent": {
+                "$ref": "#/groups/8"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Non-English Docs",
+            "text": "Non-English Docs",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/38",
+            "parent": {
+                "$ref": "#/groups/8"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "PEP Index",
+            "text": "PEP Index",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/39",
+            "parent": {
+                "$ref": "#/groups/8"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Python Books",
+            "text": "Python Books",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/40",
+            "parent": {
+                "$ref": "#/groups/8"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Python Essays",
+            "text": "Python Essays",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/41",
+            "parent": {
+                "$ref": "#/groups/5"
+            },
+            "children": [
+                {
+                    "$ref": "#/groups/9"
+                }
+            ],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Community",
+            "text": "Community",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/42",
+            "parent": {
+                "$ref": "#/groups/9"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Diversity",
+            "text": "Diversity",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/43",
+            "parent": {
+                "$ref": "#/groups/9"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Mailing Lists",
+            "text": "Mailing Lists",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/44",
+            "parent": {
+                "$ref": "#/groups/9"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "IRC",
+            "text": "IRC",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/45",
+            "parent": {
+                "$ref": "#/groups/9"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Forums",
+            "text": "Forums",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/46",
+            "parent": {
+                "$ref": "#/groups/9"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "PSF Annual Impact Report",
+            "text": "PSF Annual Impact Report",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/47",
+            "parent": {
+                "$ref": "#/groups/9"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Python Conferences",
+            "text": "Python Conferences",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/48",
+            "parent": {
+                "$ref": "#/groups/9"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Special Interest Groups",
+            "text": "Special Interest Groups",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/49",
+            "parent": {
+                "$ref": "#/groups/9"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Python Logo",
+            "text": "Python Logo",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/50",
+            "parent": {
+                "$ref": "#/groups/9"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Python Wiki",
+            "text": "Python Wiki",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/51",
+            "parent": {
+                "$ref": "#/groups/9"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Code of Conduct",
+            "text": "Code of Conduct",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/52",
+            "parent": {
+                "$ref": "#/groups/9"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Community Awards",
+            "text": "Community Awards",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/53",
+            "parent": {
+                "$ref": "#/groups/9"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Get Involved",
+            "text": "Get Involved",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/54",
+            "parent": {
+                "$ref": "#/groups/9"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Shared Stories",
+            "text": "Shared Stories",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/55",
+            "parent": {
+                "$ref": "#/groups/5"
+            },
+            "children": [
+                {
+                    "$ref": "#/groups/10"
+                }
+            ],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Success Stories",
+            "text": "Success Stories",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/56",
+            "parent": {
+                "$ref": "#/groups/10"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Arts",
+            "text": "Arts",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/57",
+            "parent": {
+                "$ref": "#/groups/10"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Business",
+            "text": "Business",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/58",
+            "parent": {
+                "$ref": "#/groups/10"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Education",
+            "text": "Education",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/59",
+            "parent": {
+                "$ref": "#/groups/10"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Engineering",
+            "text": "Engineering",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/60",
+            "parent": {
+                "$ref": "#/groups/10"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Government",
+            "text": "Government",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/61",
+            "parent": {
+                "$ref": "#/groups/10"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Scientific",
+            "text": "Scientific",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/62",
+            "parent": {
+                "$ref": "#/groups/10"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Software Development",
+            "text": "Software Development",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/63",
+            "parent": {
+                "$ref": "#/groups/5"
+            },
+            "children": [
+                {
+                    "$ref": "#/groups/11"
+                }
+            ],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "News",
+            "text": "News",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/64",
+            "parent": {
+                "$ref": "#/groups/11"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Python News",
+            "text": "Python News",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/65",
+            "parent": {
+                "$ref": "#/groups/11"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "PSF Newsletter",
+            "text": "PSF Newsletter",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/66",
+            "parent": {
+                "$ref": "#/groups/11"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "PSF News",
+            "text": "PSF News",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/67",
+            "parent": {
+                "$ref": "#/groups/11"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "PyCon US News",
+            "text": "PyCon US News",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/68",
+            "parent": {
+                "$ref": "#/groups/11"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "News from the Community",
+            "text": "News from the Community",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/69",
+            "parent": {
+                "$ref": "#/groups/5"
+            },
+            "children": [
+                {
+                    "$ref": "#/groups/12"
+                }
+            ],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Events",
+            "text": "Events",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/70",
+            "parent": {
+                "$ref": "#/groups/12"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Python Events",
+            "text": "Python Events",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/71",
+            "parent": {
+                "$ref": "#/groups/12"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "User Group Events",
+            "text": "User Group Events",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/72",
+            "parent": {
+                "$ref": "#/groups/12"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Python Events Archive",
+            "text": "Python Events Archive",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/73",
+            "parent": {
+                "$ref": "#/groups/12"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "User Group Events Archive",
+            "text": "User Group Events Archive",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/74",
+            "parent": {
+                "$ref": "#/groups/12"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Submit an Event",
+            "text": "Submit an Event",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/75",
+            "parent": {
+                "$ref": "#/groups/13"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Python>>>",
+            "text": "Python>>>",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/76",
+            "parent": {
+                "$ref": "#/groups/13"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "About>>>",
+            "text": "About>>>",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/77",
+            "parent": {
+                "$ref": "#/groups/13"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Getting Started",
+            "text": "Getting Started",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/78",
+            "parent": {
+                "$ref": "#/body"
+            },
+            "children": [
+                {
+                    "$ref": "#/texts/79"
+                }
+            ],
+            "content_layer": "body",
+            "label": "title",
+            "prov": [],
+            "orig": "Python For Beginners",
+            "text": "Python For Beginners"
+        },
+        {
+            "self_ref": "#/texts/79",
+            "parent": {
+                "$ref": "#/texts/78"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "text",
+            "prov": [],
+            "orig": "Welcome! Are you completely new to programming?\nIf not then we presume you will be looking for information about\nwhy and how to get started with Python.\nFortunately an\nexperienced programmer in any programming language (whatever it may be)\ncan pick up Python very quickly.\nIt's also easy for beginners to use and learn, so\njump in!",
+            "text": "Welcome! Are you completely new to programming?\nIf not then we presume you will be looking for information about\nwhy and how to get started with Python.\nFortunately an\nexperienced programmer in any programming language (whatever it may be)\ncan pick up Python very quickly.\nIt's also easy for beginners to use and learn, so\njump in!"
+        },
+        {
+            "self_ref": "#/texts/80",
+            "parent": {
+                "$ref": "#/body"
+            },
+            "children": [
+                {
+                    "$ref": "#/texts/81"
+                }
+            ],
+            "content_layer": "body",
+            "label": "title",
+            "prov": [],
+            "orig": "Installing",
+            "text": "Installing"
+        },
+        {
+            "self_ref": "#/texts/81",
+            "parent": {
+                "$ref": "#/texts/80"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "text",
+            "prov": [],
+            "orig": "Installing Python is generally easy, and nowadays\nmany Linux and UNIX distributions include a recent Python.\nEven\nsome Windows computers (notably those from HP) now come with Python\nalready installed.\nIf you do need to install Python and aren't confident about the\ntask you can find\na few notes on the\nBeginnersGuide/Download\nwiki page, but installation is unremarkable on most platforms.",
+            "text": "Installing Python is generally easy, and nowadays\nmany Linux and UNIX distributions include a recent Python.\nEven\nsome Windows computers (notably those from HP) now come with Python\nalready installed.\nIf you do need to install Python and aren't confident about the\ntask you can find\na few notes on the\nBeginnersGuide/Download\nwiki page, but installation is unremarkable on most platforms."
+        },
+        {
+            "self_ref": "#/texts/82",
+            "parent": {
+                "$ref": "#/body"
+            },
+            "children": [
+                {
+                    "$ref": "#/texts/83"
+                },
+                {
+                    "$ref": "#/texts/84"
+                },
+                {
+                    "$ref": "#/texts/85"
+                }
+            ],
+            "content_layer": "body",
+            "label": "title",
+            "prov": [],
+            "orig": "Learning",
+            "text": "Learning"
+        },
+        {
+            "self_ref": "#/texts/83",
+            "parent": {
+                "$ref": "#/texts/82"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "text",
+            "prov": [],
+            "orig": "Before getting started, you may want to find out which IDEs and text\neditors are tailored to make\nPython editing easy, browse the list of introductory books, or look at code samples that you might find\nhelpful.",
+            "text": "Before getting started, you may want to find out which IDEs and text\neditors are tailored to make\nPython editing easy, browse the list of introductory books, or look at code samples that you might find\nhelpful."
+        },
+        {
+            "self_ref": "#/texts/84",
+            "parent": {
+                "$ref": "#/texts/82"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "text",
+            "prov": [],
+            "orig": "There is a list of tutorials suitable for experienced programmers on the\nBeginnersGuide/Tutorials\npage. There is also a list of\nresources in other languages\nwhich might be useful if English is not your first language.",
+            "text": "There is a list of tutorials suitable for experienced programmers on the\nBeginnersGuide/Tutorials\npage. There is also a list of\nresources in other languages\nwhich might be useful if English is not your first language."
+        },
+        {
+            "self_ref": "#/texts/85",
+            "parent": {
+                "$ref": "#/texts/82"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "text",
+            "prov": [],
+            "orig": "The online documentation\nis your first port of call for definitive information.\nThere is a fairly brief\ntutorial\nthat gives you basic information about the language and\ngets you started. You can follow this by looking at the\nlibrary reference\nfor a full description of Python's many libraries and the\nlanguage reference for\na complete (though somewhat dry) explanation of Python's syntax.\nIf you are looking for common Python recipes and patterns, you\ncan browse the ActiveState Python Cookbook",
+            "text": "The online documentation\nis your first port of call for definitive information.\nThere is a fairly brief\ntutorial\nthat gives you basic information about the language and\ngets you started. You can follow this by looking at the\nlibrary reference\nfor a full description of Python's many libraries and the\nlanguage reference for\na complete (though somewhat dry) explanation of Python's syntax.\nIf you are looking for common Python recipes and patterns, you\ncan browse the ActiveState Python Cookbook"
+        },
+        {
+            "self_ref": "#/texts/86",
+            "parent": {
+                "$ref": "#/body"
+            },
+            "children": [
+                {
+                    "$ref": "#/texts/87"
+                }
+            ],
+            "content_layer": "body",
+            "label": "title",
+            "prov": [],
+            "orig": "Looking for Something Specific?",
+            "text": "Looking for Something Specific?"
+        },
+        {
+            "self_ref": "#/texts/87",
+            "parent": {
+                "$ref": "#/texts/86"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "text",
+            "prov": [],
+            "orig": "If you want to know whether a particular application, or a library\nwith particular functionality, is available in Python there are a\nnumber of possible sources of information. The Python web site\nprovides a\nPython Package Index\n(also known as the Cheese Shop, a reference to the Monty Python\nscript of that name).\nThere is also a\nsearch page for a number of sources of Python-related\ninformation. Failing that, just\nGoogle for a phrase including the word ''python''\nand you may well get the result you need.\nIf all else fails, ask on the\npython newsgroup\nand there's a good chance someone will put you on the right track.",
+            "text": "If you want to know whether a particular application, or a library\nwith particular functionality, is available in Python there are a\nnumber of possible sources of information. The Python web site\nprovides a\nPython Package Index\n(also known as the Cheese Shop, a reference to the Monty Python\nscript of that name).\nThere is also a\nsearch page for a number of sources of Python-related\ninformation. Failing that, just\nGoogle for a phrase including the word ''python''\nand you may well get the result you need.\nIf all else fails, ask on the\npython newsgroup\nand there's a good chance someone will put you on the right track."
+        },
+        {
+            "self_ref": "#/texts/88",
+            "parent": {
+                "$ref": "#/body"
+            },
+            "children": [
+                {
+                    "$ref": "#/texts/89"
+                }
+            ],
+            "content_layer": "body",
+            "label": "title",
+            "prov": [],
+            "orig": "Frequently Asked Questions",
+            "text": "Frequently Asked Questions"
+        },
+        {
+            "self_ref": "#/texts/89",
+            "parent": {
+                "$ref": "#/texts/88"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "text",
+            "prov": [],
+            "orig": "If you have a question, it's a good idea to try the\nFAQ, which answers the most commonly\nasked questions about Python.",
+            "text": "If you have a question, it's a good idea to try the\nFAQ, which answers the most commonly\nasked questions about Python."
+        },
+        {
+            "self_ref": "#/texts/90",
+            "parent": {
+                "$ref": "#/body"
+            },
+            "children": [
+                {
+                    "$ref": "#/texts/91"
+                },
+                {
+                    "$ref": "#/groups/14"
+                }
+            ],
+            "content_layer": "body",
+            "label": "title",
+            "prov": [],
+            "orig": "Looking to Help?",
+            "text": "Looking to Help?"
+        },
+        {
+            "self_ref": "#/texts/91",
+            "parent": {
+                "$ref": "#/texts/90"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "text",
+            "prov": [],
+            "orig": "If you want to help to develop Python, take a look at the\ndeveloper area for further information.\nPlease note that you don't have to be an expert programmer\nto help.  The documentation is just as important as the\ncompiler, and still needs plenty of work!",
+            "text": "If you want to help to develop Python, take a look at the\ndeveloper area for further information.\nPlease note that you don't have to be an expert programmer\nto help.  The documentation is just as important as the\ncompiler, and still needs plenty of work!"
+        },
+        {
+            "self_ref": "#/texts/92",
+            "parent": {
+                "$ref": "#/groups/14"
+            },
+            "children": [
+                {
+                    "$ref": "#/texts/93"
+                },
+                {
+                    "$ref": "#/groups/15"
+                },
+                {
+                    "$ref": "#/groups/24"
+                },
+                {
+                    "$ref": "#/texts/162"
+                }
+            ],
+            "content_layer": "body",
+            "label": "section_header",
+            "prov": [],
+            "orig": "The PSF",
+            "text": "The PSF",
+            "level": 2
+        },
+        {
+            "self_ref": "#/texts/93",
+            "parent": {
+                "$ref": "#/texts/92"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "text",
+            "prov": [],
+            "orig": "The Python Software Foundation is the organization behind Python. Become a member of the PSF and help advance the software and our mission.",
+            "text": "The Python Software Foundation is the organization behind Python. Become a member of the PSF and help advance the software and our mission."
+        },
+        {
+            "self_ref": "#/texts/94",
+            "parent": {
+                "$ref": "#/groups/15"
+            },
+            "children": [
+                {
+                    "$ref": "#/groups/16"
+                }
+            ],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "About",
+            "text": "About",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/95",
+            "parent": {
+                "$ref": "#/groups/16"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Applications",
+            "text": "Applications",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/96",
+            "parent": {
+                "$ref": "#/groups/16"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Quotes",
+            "text": "Quotes",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/97",
+            "parent": {
+                "$ref": "#/groups/16"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Getting Started",
+            "text": "Getting Started",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/98",
+            "parent": {
+                "$ref": "#/groups/16"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Help",
+            "text": "Help",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/99",
+            "parent": {
+                "$ref": "#/groups/16"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Python Brochure",
+            "text": "Python Brochure",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/100",
+            "parent": {
+                "$ref": "#/groups/15"
+            },
+            "children": [
+                {
+                    "$ref": "#/groups/17"
+                }
+            ],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Downloads",
+            "text": "Downloads",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/101",
+            "parent": {
+                "$ref": "#/groups/17"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "All releases",
+            "text": "All releases",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/102",
+            "parent": {
+                "$ref": "#/groups/17"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Source code",
+            "text": "Source code",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/103",
+            "parent": {
+                "$ref": "#/groups/17"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Windows",
+            "text": "Windows",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/104",
+            "parent": {
+                "$ref": "#/groups/17"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "macOS",
+            "text": "macOS",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/105",
+            "parent": {
+                "$ref": "#/groups/17"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Other Platforms",
+            "text": "Other Platforms",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/106",
+            "parent": {
+                "$ref": "#/groups/17"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "License",
+            "text": "License",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/107",
+            "parent": {
+                "$ref": "#/groups/17"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Alternative Implementations",
+            "text": "Alternative Implementations",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/108",
+            "parent": {
+                "$ref": "#/groups/15"
+            },
+            "children": [
+                {
+                    "$ref": "#/groups/18"
+                }
+            ],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Documentation",
+            "text": "Documentation",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/109",
+            "parent": {
+                "$ref": "#/groups/18"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Docs",
+            "text": "Docs",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/110",
+            "parent": {
+                "$ref": "#/groups/18"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Audio/Visual Talks",
+            "text": "Audio/Visual Talks",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/111",
+            "parent": {
+                "$ref": "#/groups/18"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Beginner's Guide",
+            "text": "Beginner's Guide",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/112",
+            "parent": {
+                "$ref": "#/groups/18"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Developer's Guide",
+            "text": "Developer's Guide",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/113",
+            "parent": {
+                "$ref": "#/groups/18"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "FAQ",
+            "text": "FAQ",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/114",
+            "parent": {
+                "$ref": "#/groups/18"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Non-English Docs",
+            "text": "Non-English Docs",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/115",
+            "parent": {
+                "$ref": "#/groups/18"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "PEP Index",
+            "text": "PEP Index",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/116",
+            "parent": {
+                "$ref": "#/groups/18"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Python Books",
+            "text": "Python Books",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/117",
+            "parent": {
+                "$ref": "#/groups/18"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Python Essays",
+            "text": "Python Essays",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/118",
+            "parent": {
+                "$ref": "#/groups/15"
+            },
+            "children": [
+                {
+                    "$ref": "#/groups/19"
+                }
+            ],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Community",
+            "text": "Community",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/119",
+            "parent": {
+                "$ref": "#/groups/19"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Diversity",
+            "text": "Diversity",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/120",
+            "parent": {
+                "$ref": "#/groups/19"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Mailing Lists",
+            "text": "Mailing Lists",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/121",
+            "parent": {
+                "$ref": "#/groups/19"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "IRC",
+            "text": "IRC",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/122",
+            "parent": {
+                "$ref": "#/groups/19"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Forums",
+            "text": "Forums",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/123",
+            "parent": {
+                "$ref": "#/groups/19"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "PSF Annual Impact Report",
+            "text": "PSF Annual Impact Report",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/124",
+            "parent": {
+                "$ref": "#/groups/19"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Python Conferences",
+            "text": "Python Conferences",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/125",
+            "parent": {
+                "$ref": "#/groups/19"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Special Interest Groups",
+            "text": "Special Interest Groups",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/126",
+            "parent": {
+                "$ref": "#/groups/19"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Python Logo",
+            "text": "Python Logo",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/127",
+            "parent": {
+                "$ref": "#/groups/19"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Python Wiki",
+            "text": "Python Wiki",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/128",
+            "parent": {
+                "$ref": "#/groups/19"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Code of Conduct",
+            "text": "Code of Conduct",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/129",
+            "parent": {
+                "$ref": "#/groups/19"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Community Awards",
+            "text": "Community Awards",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/130",
+            "parent": {
+                "$ref": "#/groups/19"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Get Involved",
+            "text": "Get Involved",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/131",
+            "parent": {
+                "$ref": "#/groups/19"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Shared Stories",
+            "text": "Shared Stories",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/132",
+            "parent": {
+                "$ref": "#/groups/15"
+            },
+            "children": [
+                {
+                    "$ref": "#/groups/20"
+                }
+            ],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Success Stories",
+            "text": "Success Stories",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/133",
+            "parent": {
+                "$ref": "#/groups/20"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Arts",
+            "text": "Arts",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/134",
+            "parent": {
+                "$ref": "#/groups/20"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Business",
+            "text": "Business",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/135",
+            "parent": {
+                "$ref": "#/groups/20"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Education",
+            "text": "Education",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/136",
+            "parent": {
+                "$ref": "#/groups/20"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Engineering",
+            "text": "Engineering",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/137",
+            "parent": {
+                "$ref": "#/groups/20"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Government",
+            "text": "Government",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/138",
+            "parent": {
+                "$ref": "#/groups/20"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Scientific",
+            "text": "Scientific",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/139",
+            "parent": {
+                "$ref": "#/groups/20"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Software Development",
+            "text": "Software Development",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/140",
+            "parent": {
+                "$ref": "#/groups/15"
+            },
+            "children": [
+                {
+                    "$ref": "#/groups/21"
+                }
+            ],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "News",
+            "text": "News",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/141",
+            "parent": {
+                "$ref": "#/groups/21"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Python News",
+            "text": "Python News",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/142",
+            "parent": {
+                "$ref": "#/groups/21"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "PSF Newsletter",
+            "text": "PSF Newsletter",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/143",
+            "parent": {
+                "$ref": "#/groups/21"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "PSF News",
+            "text": "PSF News",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/144",
+            "parent": {
+                "$ref": "#/groups/21"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "PyCon US News",
+            "text": "PyCon US News",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/145",
+            "parent": {
+                "$ref": "#/groups/21"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "News from the Community",
+            "text": "News from the Community",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/146",
+            "parent": {
+                "$ref": "#/groups/15"
+            },
+            "children": [
+                {
+                    "$ref": "#/groups/22"
+                }
+            ],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Events",
+            "text": "Events",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/147",
+            "parent": {
+                "$ref": "#/groups/22"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Python Events",
+            "text": "Python Events",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/148",
+            "parent": {
+                "$ref": "#/groups/22"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "User Group Events",
+            "text": "User Group Events",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/149",
+            "parent": {
+                "$ref": "#/groups/22"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Python Events Archive",
+            "text": "Python Events Archive",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/150",
+            "parent": {
+                "$ref": "#/groups/22"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "User Group Events Archive",
+            "text": "User Group Events Archive",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/151",
+            "parent": {
+                "$ref": "#/groups/22"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Submit an Event",
+            "text": "Submit an Event",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/152",
+            "parent": {
+                "$ref": "#/groups/15"
+            },
+            "children": [
+                {
+                    "$ref": "#/groups/23"
+                }
+            ],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Contributing",
+            "text": "Contributing",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/153",
+            "parent": {
+                "$ref": "#/groups/23"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Developer's Guide",
+            "text": "Developer's Guide",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/154",
+            "parent": {
+                "$ref": "#/groups/23"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Issue Tracker",
+            "text": "Issue Tracker",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/155",
+            "parent": {
+                "$ref": "#/groups/23"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "python-dev list",
+            "text": "python-dev list",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/156",
+            "parent": {
+                "$ref": "#/groups/23"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Core Mentorship",
+            "text": "Core Mentorship",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/157",
+            "parent": {
+                "$ref": "#/groups/23"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Report a Security Issue",
+            "text": "Report a Security Issue",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/158",
+            "parent": {
+                "$ref": "#/groups/24"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Help & General Contact",
+            "text": "Help & General Contact",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/159",
+            "parent": {
+                "$ref": "#/groups/24"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Diversity Initiatives",
+            "text": "Diversity Initiatives",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/160",
+            "parent": {
+                "$ref": "#/groups/24"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Submit Website Bug",
+            "text": "Submit Website Bug",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/161",
+            "parent": {
+                "$ref": "#/groups/24"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "list_item",
+            "prov": [],
+            "orig": "Status",
+            "text": "Status",
+            "enumerated": false,
+            "marker": ""
+        },
+        {
+            "self_ref": "#/texts/162",
+            "parent": {
+                "$ref": "#/texts/92"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "text",
+            "prov": [],
+            "orig": "Copyright \u00a92001-2025.\n                            \u00a0Python Software Foundation\n                            \u00a0Legal Statements\n                            \u00a0Privacy Notice",
+            "text": "Copyright \u00a92001-2025.\n                            \u00a0Python Software Foundation\n                            \u00a0Legal Statements\n                            \u00a0Privacy Notice"
+        }
+    ],
+    "pictures": [],
+    "tables": [],
+    "key_value_items": [],
+    "form_items": [],
+    "pages": {}
+}

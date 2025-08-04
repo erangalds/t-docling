@@ -1,0 +1,5039 @@
+{
+    "schema_name": "DoclingDocument",
+    "version": "1.5.0",
+    "name": "word",
+    "origin": {
+        "mimetype": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        "binary_hash": 6113501360536767611,
+        "filename": "word.docx"
+    },
+    "furniture": {
+        "self_ref": "#/furniture",
+        "children": [],
+        "content_layer": "furniture",
+        "name": "_root_",
+        "label": "unspecified"
+    },
+    "body": {
+        "self_ref": "#/body",
+        "children": [
+            {
+                "$ref": "#/groups/0"
+            }
+        ],
+        "content_layer": "body",
+        "name": "_root_",
+        "label": "unspecified"
+    },
+    "groups": [
+        {
+            "self_ref": "#/groups/0",
+            "parent": {
+                "$ref": "#/body"
+            },
+            "children": [
+                {
+                    "$ref": "#/texts/0"
+                }
+            ],
+            "content_layer": "body",
+            "name": "header-0",
+            "label": "section"
+        }
+    ],
+    "texts": [
+        {
+            "self_ref": "#/texts/0",
+            "parent": {
+                "$ref": "#/groups/0"
+            },
+            "children": [
+                {
+                    "$ref": "#/texts/1"
+                },
+                {
+                    "$ref": "#/texts/2"
+                },
+                {
+                    "$ref": "#/texts/3"
+                },
+                {
+                    "$ref": "#/texts/4"
+                },
+                {
+                    "$ref": "#/texts/5"
+                },
+                {
+                    "$ref": "#/texts/6"
+                },
+                {
+                    "$ref": "#/texts/7"
+                },
+                {
+                    "$ref": "#/texts/8"
+                },
+                {
+                    "$ref": "#/texts/9"
+                },
+                {
+                    "$ref": "#/texts/10"
+                },
+                {
+                    "$ref": "#/texts/11"
+                },
+                {
+                    "$ref": "#/texts/12"
+                },
+                {
+                    "$ref": "#/texts/13"
+                },
+                {
+                    "$ref": "#/texts/14"
+                },
+                {
+                    "$ref": "#/texts/15"
+                },
+                {
+                    "$ref": "#/texts/16"
+                },
+                {
+                    "$ref": "#/texts/17"
+                },
+                {
+                    "$ref": "#/texts/18"
+                },
+                {
+                    "$ref": "#/texts/19"
+                },
+                {
+                    "$ref": "#/texts/20"
+                },
+                {
+                    "$ref": "#/texts/21"
+                },
+                {
+                    "$ref": "#/texts/22"
+                },
+                {
+                    "$ref": "#/texts/23"
+                },
+                {
+                    "$ref": "#/texts/24"
+                },
+                {
+                    "$ref": "#/texts/25"
+                },
+                {
+                    "$ref": "#/texts/26"
+                },
+                {
+                    "$ref": "#/texts/27"
+                },
+                {
+                    "$ref": "#/texts/28"
+                },
+                {
+                    "$ref": "#/texts/29"
+                },
+                {
+                    "$ref": "#/texts/30"
+                },
+                {
+                    "$ref": "#/texts/31"
+                },
+                {
+                    "$ref": "#/texts/32"
+                },
+                {
+                    "$ref": "#/texts/33"
+                },
+                {
+                    "$ref": "#/texts/34"
+                },
+                {
+                    "$ref": "#/texts/35"
+                },
+                {
+                    "$ref": "#/texts/36"
+                },
+                {
+                    "$ref": "#/texts/37"
+                },
+                {
+                    "$ref": "#/texts/38"
+                },
+                {
+                    "$ref": "#/texts/39"
+                },
+                {
+                    "$ref": "#/texts/40"
+                },
+                {
+                    "$ref": "#/texts/41"
+                },
+                {
+                    "$ref": "#/texts/42"
+                },
+                {
+                    "$ref": "#/texts/43"
+                },
+                {
+                    "$ref": "#/texts/44"
+                },
+                {
+                    "$ref": "#/texts/45"
+                },
+                {
+                    "$ref": "#/texts/46"
+                },
+                {
+                    "$ref": "#/texts/47"
+                },
+                {
+                    "$ref": "#/texts/48"
+                },
+                {
+                    "$ref": "#/texts/49"
+                },
+                {
+                    "$ref": "#/texts/50"
+                },
+                {
+                    "$ref": "#/texts/51"
+                },
+                {
+                    "$ref": "#/texts/52"
+                },
+                {
+                    "$ref": "#/texts/53"
+                },
+                {
+                    "$ref": "#/texts/54"
+                },
+                {
+                    "$ref": "#/texts/55"
+                },
+                {
+                    "$ref": "#/texts/56"
+                },
+                {
+                    "$ref": "#/texts/57"
+                },
+                {
+                    "$ref": "#/texts/58"
+                },
+                {
+                    "$ref": "#/texts/59"
+                },
+                {
+                    "$ref": "#/texts/60"
+                },
+                {
+                    "$ref": "#/texts/61"
+                },
+                {
+                    "$ref": "#/texts/62"
+                },
+                {
+                    "$ref": "#/texts/63"
+                },
+                {
+                    "$ref": "#/texts/64"
+                },
+                {
+                    "$ref": "#/texts/65"
+                },
+                {
+                    "$ref": "#/texts/66"
+                },
+                {
+                    "$ref": "#/texts/67"
+                },
+                {
+                    "$ref": "#/texts/68"
+                },
+                {
+                    "$ref": "#/texts/69"
+                },
+                {
+                    "$ref": "#/texts/70"
+                },
+                {
+                    "$ref": "#/texts/71"
+                },
+                {
+                    "$ref": "#/texts/72"
+                },
+                {
+                    "$ref": "#/texts/73"
+                },
+                {
+                    "$ref": "#/texts/74"
+                },
+                {
+                    "$ref": "#/texts/75"
+                },
+                {
+                    "$ref": "#/texts/76"
+                },
+                {
+                    "$ref": "#/texts/87"
+                },
+                {
+                    "$ref": "#/texts/100"
+                },
+                {
+                    "$ref": "#/texts/126"
+                },
+                {
+                    "$ref": "#/texts/144"
+                },
+                {
+                    "$ref": "#/texts/150"
+                }
+            ],
+            "content_layer": "body",
+            "label": "section_header",
+            "prov": [],
+            "orig": "Python Org",
+            "text": "Python Org",
+            "level": 1
+        },
+        {
+            "self_ref": "#/texts/1",
+            "parent": {
+                "$ref": "#/texts/0"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "",
+            "text": ""
+        },
+        {
+            "self_ref": "#/texts/2",
+            "parent": {
+                "$ref": "#/texts/0"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- A A",
+            "text": "- A A",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/3",
+            "parent": {
+                "$ref": "#/texts/0"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Smaller",
+            "text": "- Smaller",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/4",
+            "parent": {
+                "$ref": "#/texts/0"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Larger",
+            "text": "- Larger",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/5",
+            "parent": {
+                "$ref": "#/texts/0"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Reset",
+            "text": "- Reset",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/6",
+            "parent": {
+                "$ref": "#/texts/0"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "",
+            "text": ""
+        },
+        {
+            "self_ref": "#/texts/7",
+            "parent": {
+                "$ref": "#/texts/0"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Socialize",
+            "text": "- Socialize",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/8",
+            "parent": {
+                "$ref": "#/texts/0"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- LinkedIn",
+            "text": "- LinkedIn",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/9",
+            "parent": {
+                "$ref": "#/texts/0"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Mastodon",
+            "text": "- Mastodon",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/10",
+            "parent": {
+                "$ref": "#/texts/0"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Chat on IRC",
+            "text": "- Chat on IRC",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/11",
+            "parent": {
+                "$ref": "#/texts/0"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Twitter",
+            "text": "- Twitter",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/12",
+            "parent": {
+                "$ref": "#/texts/0"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "",
+            "text": ""
+        },
+        {
+            "self_ref": "#/texts/13",
+            "parent": {
+                "$ref": "#/texts/0"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- About",
+            "text": "- About",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/14",
+            "parent": {
+                "$ref": "#/texts/0"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Applications",
+            "text": "- Applications",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/15",
+            "parent": {
+                "$ref": "#/texts/0"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Quotes",
+            "text": "- Quotes",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/16",
+            "parent": {
+                "$ref": "#/texts/0"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Getting Started",
+            "text": "- Getting Started",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/17",
+            "parent": {
+                "$ref": "#/texts/0"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Help",
+            "text": "- Help",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/18",
+            "parent": {
+                "$ref": "#/texts/0"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Python Brochure",
+            "text": "- Python Brochure",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/19",
+            "parent": {
+                "$ref": "#/texts/0"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Downloads",
+            "text": "- Downloads",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/20",
+            "parent": {
+                "$ref": "#/texts/0"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- All releases",
+            "text": "- All releases",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/21",
+            "parent": {
+                "$ref": "#/texts/0"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Source code",
+            "text": "- Source code",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/22",
+            "parent": {
+                "$ref": "#/texts/0"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Windows",
+            "text": "- Windows",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/23",
+            "parent": {
+                "$ref": "#/texts/0"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- macOS",
+            "text": "- macOS",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/24",
+            "parent": {
+                "$ref": "#/texts/0"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Other Platforms",
+            "text": "- Other Platforms",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/25",
+            "parent": {
+                "$ref": "#/texts/0"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- License",
+            "text": "- License",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/26",
+            "parent": {
+                "$ref": "#/texts/0"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Alternative Implementations",
+            "text": "- Alternative Implementations",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/27",
+            "parent": {
+                "$ref": "#/texts/0"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Documentation",
+            "text": "- Documentation",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/28",
+            "parent": {
+                "$ref": "#/texts/0"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Docs",
+            "text": "- Docs",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/29",
+            "parent": {
+                "$ref": "#/texts/0"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Audio/Visual Talks",
+            "text": "- Audio/Visual Talks",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/30",
+            "parent": {
+                "$ref": "#/texts/0"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Beginner's Guide",
+            "text": "- Beginner's Guide",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/31",
+            "parent": {
+                "$ref": "#/texts/0"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Developer's Guide",
+            "text": "- Developer's Guide",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/32",
+            "parent": {
+                "$ref": "#/texts/0"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- FAQ",
+            "text": "- FAQ",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/33",
+            "parent": {
+                "$ref": "#/texts/0"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Non-English Docs",
+            "text": "- Non-English Docs",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/34",
+            "parent": {
+                "$ref": "#/texts/0"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- PEP Index",
+            "text": "- PEP Index",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/35",
+            "parent": {
+                "$ref": "#/texts/0"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Python Books",
+            "text": "- Python Books",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/36",
+            "parent": {
+                "$ref": "#/texts/0"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Python Essays",
+            "text": "- Python Essays",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/37",
+            "parent": {
+                "$ref": "#/texts/0"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Community",
+            "text": "- Community",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/38",
+            "parent": {
+                "$ref": "#/texts/0"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Diversity",
+            "text": "- Diversity",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/39",
+            "parent": {
+                "$ref": "#/texts/0"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Mailing Lists",
+            "text": "- Mailing Lists",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/40",
+            "parent": {
+                "$ref": "#/texts/0"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- IRC",
+            "text": "- IRC",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/41",
+            "parent": {
+                "$ref": "#/texts/0"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Forums",
+            "text": "- Forums",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/42",
+            "parent": {
+                "$ref": "#/texts/0"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- PSF Annual Impact Report",
+            "text": "- PSF Annual Impact Report",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/43",
+            "parent": {
+                "$ref": "#/texts/0"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Python Conferences",
+            "text": "- Python Conferences",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/44",
+            "parent": {
+                "$ref": "#/texts/0"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Special Interest Groups",
+            "text": "- Special Interest Groups",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/45",
+            "parent": {
+                "$ref": "#/texts/0"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Python Logo",
+            "text": "- Python Logo",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/46",
+            "parent": {
+                "$ref": "#/texts/0"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Python Wiki",
+            "text": "- Python Wiki",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/47",
+            "parent": {
+                "$ref": "#/texts/0"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Code of Conduct",
+            "text": "- Code of Conduct",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/48",
+            "parent": {
+                "$ref": "#/texts/0"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Community Awards",
+            "text": "- Community Awards",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/49",
+            "parent": {
+                "$ref": "#/texts/0"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Get Involved",
+            "text": "- Get Involved",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/50",
+            "parent": {
+                "$ref": "#/texts/0"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Shared Stories",
+            "text": "- Shared Stories",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/51",
+            "parent": {
+                "$ref": "#/texts/0"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Success Stories",
+            "text": "- Success Stories",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/52",
+            "parent": {
+                "$ref": "#/texts/0"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Arts",
+            "text": "- Arts",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/53",
+            "parent": {
+                "$ref": "#/texts/0"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Business",
+            "text": "- Business",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/54",
+            "parent": {
+                "$ref": "#/texts/0"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Education",
+            "text": "- Education",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/55",
+            "parent": {
+                "$ref": "#/texts/0"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Engineering",
+            "text": "- Engineering",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/56",
+            "parent": {
+                "$ref": "#/texts/0"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Government",
+            "text": "- Government",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/57",
+            "parent": {
+                "$ref": "#/texts/0"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Scientific",
+            "text": "- Scientific",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/58",
+            "parent": {
+                "$ref": "#/texts/0"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Software Development",
+            "text": "- Software Development",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/59",
+            "parent": {
+                "$ref": "#/texts/0"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- News",
+            "text": "- News",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/60",
+            "parent": {
+                "$ref": "#/texts/0"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Python News",
+            "text": "- Python News",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/61",
+            "parent": {
+                "$ref": "#/texts/0"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- PSF Newsletter",
+            "text": "- PSF Newsletter",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/62",
+            "parent": {
+                "$ref": "#/texts/0"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- PSF News",
+            "text": "- PSF News",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/63",
+            "parent": {
+                "$ref": "#/texts/0"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- PyCon US News",
+            "text": "- PyCon US News",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/64",
+            "parent": {
+                "$ref": "#/texts/0"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- News from the Community",
+            "text": "- News from the Community",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/65",
+            "parent": {
+                "$ref": "#/texts/0"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Events",
+            "text": "- Events",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/66",
+            "parent": {
+                "$ref": "#/texts/0"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Python Events",
+            "text": "- Python Events",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/67",
+            "parent": {
+                "$ref": "#/texts/0"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- User Group Events",
+            "text": "- User Group Events",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/68",
+            "parent": {
+                "$ref": "#/texts/0"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Python Events Archive",
+            "text": "- Python Events Archive",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/69",
+            "parent": {
+                "$ref": "#/texts/0"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- User Group Events Archive",
+            "text": "- User Group Events Archive",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/70",
+            "parent": {
+                "$ref": "#/texts/0"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Submit an Event",
+            "text": "- Submit an Event",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/71",
+            "parent": {
+                "$ref": "#/texts/0"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "",
+            "text": ""
+        },
+        {
+            "self_ref": "#/texts/72",
+            "parent": {
+                "$ref": "#/texts/0"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Python&gt;&gt;&gt;",
+            "text": "- Python&gt;&gt;&gt;",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/73",
+            "parent": {
+                "$ref": "#/texts/0"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- About&gt;&gt;&gt;",
+            "text": "- About&gt;&gt;&gt;",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/74",
+            "parent": {
+                "$ref": "#/texts/0"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Getting Started",
+            "text": "- Getting Started",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/75",
+            "parent": {
+                "$ref": "#/texts/0"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "",
+            "text": ""
+        },
+        {
+            "self_ref": "#/texts/76",
+            "parent": {
+                "$ref": "#/texts/0"
+            },
+            "children": [
+                {
+                    "$ref": "#/texts/77"
+                },
+                {
+                    "$ref": "#/texts/78"
+                },
+                {
+                    "$ref": "#/texts/79"
+                },
+                {
+                    "$ref": "#/texts/80"
+                },
+                {
+                    "$ref": "#/texts/81"
+                },
+                {
+                    "$ref": "#/texts/82"
+                },
+                {
+                    "$ref": "#/texts/83"
+                },
+                {
+                    "$ref": "#/texts/84"
+                },
+                {
+                    "$ref": "#/texts/85"
+                },
+                {
+                    "$ref": "#/texts/86"
+                }
+            ],
+            "content_layer": "body",
+            "label": "section_header",
+            "prov": [],
+            "orig": "Python For Beginners",
+            "text": "Python For Beginners",
+            "level": 2
+        },
+        {
+            "self_ref": "#/texts/77",
+            "parent": {
+                "$ref": "#/texts/76"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "",
+            "text": ""
+        },
+        {
+            "self_ref": "#/texts/78",
+            "parent": {
+                "$ref": "#/texts/76"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "Welcome! Are you completely new to programming?",
+            "text": "Welcome! Are you completely new to programming?",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/79",
+            "parent": {
+                "$ref": "#/texts/76"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "If not then we presume you will be looking for information about",
+            "text": "If not then we presume you will be looking for information about",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/80",
+            "parent": {
+                "$ref": "#/texts/76"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "why and how to get started with Python.",
+            "text": "why and how to get started with Python.",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/81",
+            "parent": {
+                "$ref": "#/texts/76"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "Fortunately an",
+            "text": "Fortunately an",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/82",
+            "parent": {
+                "$ref": "#/texts/76"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "experienced programmer in any programming language (whatever it may be)",
+            "text": "experienced programmer in any programming language (whatever it may be)",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/83",
+            "parent": {
+                "$ref": "#/texts/76"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "can pick up Python very quickly.",
+            "text": "can pick up Python very quickly.",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/84",
+            "parent": {
+                "$ref": "#/texts/76"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "It's also easy for beginners to use and learn, so",
+            "text": "It's also easy for beginners to use and learn, so",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/85",
+            "parent": {
+                "$ref": "#/texts/76"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "jump in!",
+            "text": "jump in!",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/86",
+            "parent": {
+                "$ref": "#/texts/76"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "",
+            "text": ""
+        },
+        {
+            "self_ref": "#/texts/87",
+            "parent": {
+                "$ref": "#/texts/0"
+            },
+            "children": [
+                {
+                    "$ref": "#/texts/88"
+                },
+                {
+                    "$ref": "#/texts/89"
+                },
+                {
+                    "$ref": "#/texts/90"
+                },
+                {
+                    "$ref": "#/texts/91"
+                },
+                {
+                    "$ref": "#/texts/92"
+                },
+                {
+                    "$ref": "#/texts/93"
+                },
+                {
+                    "$ref": "#/texts/94"
+                },
+                {
+                    "$ref": "#/texts/95"
+                },
+                {
+                    "$ref": "#/texts/96"
+                },
+                {
+                    "$ref": "#/texts/97"
+                },
+                {
+                    "$ref": "#/texts/98"
+                },
+                {
+                    "$ref": "#/texts/99"
+                }
+            ],
+            "content_layer": "body",
+            "label": "section_header",
+            "prov": [],
+            "orig": "Installing",
+            "text": "Installing",
+            "level": 2
+        },
+        {
+            "self_ref": "#/texts/88",
+            "parent": {
+                "$ref": "#/texts/87"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "",
+            "text": ""
+        },
+        {
+            "self_ref": "#/texts/89",
+            "parent": {
+                "$ref": "#/texts/87"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "Installing Python is generally easy, and nowadays",
+            "text": "Installing Python is generally easy, and nowadays",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/90",
+            "parent": {
+                "$ref": "#/texts/87"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "many Linux and UNIX distributions include a recent Python.",
+            "text": "many Linux and UNIX distributions include a recent Python.",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/91",
+            "parent": {
+                "$ref": "#/texts/87"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "Even",
+            "text": "Even",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/92",
+            "parent": {
+                "$ref": "#/texts/87"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "some Windows computers (notably those from HP) now come with Python",
+            "text": "some Windows computers (notably those from HP) now come with Python",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/93",
+            "parent": {
+                "$ref": "#/texts/87"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "already installed.",
+            "text": "already installed.",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/94",
+            "parent": {
+                "$ref": "#/texts/87"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "If you do need to install Python and aren't confident about the",
+            "text": "If you do need to install Python and aren't confident about the",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/95",
+            "parent": {
+                "$ref": "#/texts/87"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "task you can find",
+            "text": "task you can find",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/96",
+            "parent": {
+                "$ref": "#/texts/87"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "a few notes on the",
+            "text": "a few notes on the",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/97",
+            "parent": {
+                "$ref": "#/texts/87"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "BeginnersGuide/Download",
+            "text": "BeginnersGuide/Download",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/98",
+            "parent": {
+                "$ref": "#/texts/87"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "wiki page, but installation is unremarkable on most platforms.",
+            "text": "wiki page, but installation is unremarkable on most platforms.",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/99",
+            "parent": {
+                "$ref": "#/texts/87"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "",
+            "text": ""
+        },
+        {
+            "self_ref": "#/texts/100",
+            "parent": {
+                "$ref": "#/texts/0"
+            },
+            "children": [
+                {
+                    "$ref": "#/texts/101"
+                },
+                {
+                    "$ref": "#/texts/102"
+                },
+                {
+                    "$ref": "#/texts/103"
+                },
+                {
+                    "$ref": "#/texts/104"
+                },
+                {
+                    "$ref": "#/texts/105"
+                },
+                {
+                    "$ref": "#/texts/106"
+                },
+                {
+                    "$ref": "#/texts/107"
+                },
+                {
+                    "$ref": "#/texts/108"
+                },
+                {
+                    "$ref": "#/texts/109"
+                },
+                {
+                    "$ref": "#/texts/110"
+                },
+                {
+                    "$ref": "#/texts/111"
+                },
+                {
+                    "$ref": "#/texts/112"
+                },
+                {
+                    "$ref": "#/texts/113"
+                },
+                {
+                    "$ref": "#/texts/114"
+                },
+                {
+                    "$ref": "#/texts/115"
+                },
+                {
+                    "$ref": "#/texts/116"
+                },
+                {
+                    "$ref": "#/texts/117"
+                },
+                {
+                    "$ref": "#/texts/118"
+                },
+                {
+                    "$ref": "#/texts/119"
+                },
+                {
+                    "$ref": "#/texts/120"
+                },
+                {
+                    "$ref": "#/texts/121"
+                },
+                {
+                    "$ref": "#/texts/122"
+                },
+                {
+                    "$ref": "#/texts/123"
+                },
+                {
+                    "$ref": "#/texts/124"
+                },
+                {
+                    "$ref": "#/texts/125"
+                }
+            ],
+            "content_layer": "body",
+            "label": "section_header",
+            "prov": [],
+            "orig": "Learning",
+            "text": "Learning",
+            "level": 2
+        },
+        {
+            "self_ref": "#/texts/101",
+            "parent": {
+                "$ref": "#/texts/100"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "",
+            "text": ""
+        },
+        {
+            "self_ref": "#/texts/102",
+            "parent": {
+                "$ref": "#/texts/100"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "Before getting started, you may want to find out which IDEs and text",
+            "text": "Before getting started, you may want to find out which IDEs and text",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/103",
+            "parent": {
+                "$ref": "#/texts/100"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "editors are tailored to make",
+            "text": "editors are tailored to make",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/104",
+            "parent": {
+                "$ref": "#/texts/100"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "Python editing easy, browse the list of introductory books, or look at code samples that you might find",
+            "text": "Python editing easy, browse the list of introductory books, or look at code samples that you might find",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/105",
+            "parent": {
+                "$ref": "#/texts/100"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "helpful.",
+            "text": "helpful.",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/106",
+            "parent": {
+                "$ref": "#/texts/100"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "",
+            "text": ""
+        },
+        {
+            "self_ref": "#/texts/107",
+            "parent": {
+                "$ref": "#/texts/100"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "There is a list of tutorials suitable for experienced programmers on the",
+            "text": "There is a list of tutorials suitable for experienced programmers on the",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/108",
+            "parent": {
+                "$ref": "#/texts/100"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "BeginnersGuide/Tutorials",
+            "text": "BeginnersGuide/Tutorials",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/109",
+            "parent": {
+                "$ref": "#/texts/100"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "page. There is also a list of",
+            "text": "page. There is also a list of",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/110",
+            "parent": {
+                "$ref": "#/texts/100"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "resources in other languages",
+            "text": "resources in other languages",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/111",
+            "parent": {
+                "$ref": "#/texts/100"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "which might be useful if English is not your first language.",
+            "text": "which might be useful if English is not your first language.",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/112",
+            "parent": {
+                "$ref": "#/texts/100"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "",
+            "text": ""
+        },
+        {
+            "self_ref": "#/texts/113",
+            "parent": {
+                "$ref": "#/texts/100"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "The online documentation",
+            "text": "The online documentation",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/114",
+            "parent": {
+                "$ref": "#/texts/100"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "is your first port of call for definitive information.",
+            "text": "is your first port of call for definitive information.",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/115",
+            "parent": {
+                "$ref": "#/texts/100"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "There is a fairly brief",
+            "text": "There is a fairly brief",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/116",
+            "parent": {
+                "$ref": "#/texts/100"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "tutorial",
+            "text": "tutorial",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/117",
+            "parent": {
+                "$ref": "#/texts/100"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "that gives you basic information about the language and",
+            "text": "that gives you basic information about the language and",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/118",
+            "parent": {
+                "$ref": "#/texts/100"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "gets you started. You can follow this by looking at the",
+            "text": "gets you started. You can follow this by looking at the",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/119",
+            "parent": {
+                "$ref": "#/texts/100"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "library reference",
+            "text": "library reference",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/120",
+            "parent": {
+                "$ref": "#/texts/100"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "for a full description of Python's many libraries and the",
+            "text": "for a full description of Python's many libraries and the",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/121",
+            "parent": {
+                "$ref": "#/texts/100"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "language reference for",
+            "text": "language reference for",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/122",
+            "parent": {
+                "$ref": "#/texts/100"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "a complete (though somewhat dry) explanation of Python's syntax.",
+            "text": "a complete (though somewhat dry) explanation of Python's syntax.",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/123",
+            "parent": {
+                "$ref": "#/texts/100"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "If you are looking for common Python recipes and patterns, you",
+            "text": "If you are looking for common Python recipes and patterns, you",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/124",
+            "parent": {
+                "$ref": "#/texts/100"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "can browse the ActiveState Python Cookbook",
+            "text": "can browse the ActiveState Python Cookbook",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/125",
+            "parent": {
+                "$ref": "#/texts/100"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "",
+            "text": ""
+        },
+        {
+            "self_ref": "#/texts/126",
+            "parent": {
+                "$ref": "#/texts/0"
+            },
+            "children": [
+                {
+                    "$ref": "#/texts/127"
+                },
+                {
+                    "$ref": "#/texts/128"
+                },
+                {
+                    "$ref": "#/texts/129"
+                },
+                {
+                    "$ref": "#/texts/130"
+                },
+                {
+                    "$ref": "#/texts/131"
+                },
+                {
+                    "$ref": "#/texts/132"
+                },
+                {
+                    "$ref": "#/texts/133"
+                },
+                {
+                    "$ref": "#/texts/134"
+                },
+                {
+                    "$ref": "#/texts/135"
+                },
+                {
+                    "$ref": "#/texts/136"
+                },
+                {
+                    "$ref": "#/texts/137"
+                },
+                {
+                    "$ref": "#/texts/138"
+                },
+                {
+                    "$ref": "#/texts/139"
+                },
+                {
+                    "$ref": "#/texts/140"
+                },
+                {
+                    "$ref": "#/texts/141"
+                },
+                {
+                    "$ref": "#/texts/142"
+                },
+                {
+                    "$ref": "#/texts/143"
+                }
+            ],
+            "content_layer": "body",
+            "label": "section_header",
+            "prov": [],
+            "orig": "Looking for Something Specific?",
+            "text": "Looking for Something Specific?",
+            "level": 2
+        },
+        {
+            "self_ref": "#/texts/127",
+            "parent": {
+                "$ref": "#/texts/126"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "",
+            "text": ""
+        },
+        {
+            "self_ref": "#/texts/128",
+            "parent": {
+                "$ref": "#/texts/126"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "If you want to know whether a particular application, or a library",
+            "text": "If you want to know whether a particular application, or a library",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/129",
+            "parent": {
+                "$ref": "#/texts/126"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "with particular functionality, is available in Python there are a",
+            "text": "with particular functionality, is available in Python there are a",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/130",
+            "parent": {
+                "$ref": "#/texts/126"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "number of possible sources of information. The Python web site",
+            "text": "number of possible sources of information. The Python web site",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/131",
+            "parent": {
+                "$ref": "#/texts/126"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "provides a",
+            "text": "provides a",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/132",
+            "parent": {
+                "$ref": "#/texts/126"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "Python Package Index",
+            "text": "Python Package Index",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/133",
+            "parent": {
+                "$ref": "#/texts/126"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "(also known as the Cheese Shop, a reference to the Monty Python",
+            "text": "(also known as the Cheese Shop, a reference to the Monty Python",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/134",
+            "parent": {
+                "$ref": "#/texts/126"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "script of that name).",
+            "text": "script of that name).",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/135",
+            "parent": {
+                "$ref": "#/texts/126"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "There is also a",
+            "text": "There is also a",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/136",
+            "parent": {
+                "$ref": "#/texts/126"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "search page for a number of sources of Python-related",
+            "text": "search page for a number of sources of Python-related",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/137",
+            "parent": {
+                "$ref": "#/texts/126"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "information. Failing that, just",
+            "text": "information. Failing that, just",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/138",
+            "parent": {
+                "$ref": "#/texts/126"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "Google for a phrase including the word ''python''",
+            "text": "Google for a phrase including the word ''python''",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/139",
+            "parent": {
+                "$ref": "#/texts/126"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "and you may well get the result you need.",
+            "text": "and you may well get the result you need.",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/140",
+            "parent": {
+                "$ref": "#/texts/126"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "If all else fails, ask on the",
+            "text": "If all else fails, ask on the",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/141",
+            "parent": {
+                "$ref": "#/texts/126"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "python newsgroup",
+            "text": "python newsgroup",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/142",
+            "parent": {
+                "$ref": "#/texts/126"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "and there's a good chance someone will put you on the right track.",
+            "text": "and there's a good chance someone will put you on the right track.",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/143",
+            "parent": {
+                "$ref": "#/texts/126"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "",
+            "text": ""
+        },
+        {
+            "self_ref": "#/texts/144",
+            "parent": {
+                "$ref": "#/texts/0"
+            },
+            "children": [
+                {
+                    "$ref": "#/texts/145"
+                },
+                {
+                    "$ref": "#/texts/146"
+                },
+                {
+                    "$ref": "#/texts/147"
+                },
+                {
+                    "$ref": "#/texts/148"
+                },
+                {
+                    "$ref": "#/texts/149"
+                }
+            ],
+            "content_layer": "body",
+            "label": "section_header",
+            "prov": [],
+            "orig": "Frequently Asked Questions",
+            "text": "Frequently Asked Questions",
+            "level": 2
+        },
+        {
+            "self_ref": "#/texts/145",
+            "parent": {
+                "$ref": "#/texts/144"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "",
+            "text": ""
+        },
+        {
+            "self_ref": "#/texts/146",
+            "parent": {
+                "$ref": "#/texts/144"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "If you have a question, it's a good idea to try the",
+            "text": "If you have a question, it's a good idea to try the",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/147",
+            "parent": {
+                "$ref": "#/texts/144"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "FAQ, which answers the most commonly",
+            "text": "FAQ, which answers the most commonly",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/148",
+            "parent": {
+                "$ref": "#/texts/144"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "asked questions about Python.",
+            "text": "asked questions about Python.",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/149",
+            "parent": {
+                "$ref": "#/texts/144"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "",
+            "text": ""
+        },
+        {
+            "self_ref": "#/texts/150",
+            "parent": {
+                "$ref": "#/texts/0"
+            },
+            "children": [
+                {
+                    "$ref": "#/texts/151"
+                },
+                {
+                    "$ref": "#/texts/152"
+                },
+                {
+                    "$ref": "#/texts/153"
+                },
+                {
+                    "$ref": "#/texts/154"
+                },
+                {
+                    "$ref": "#/texts/155"
+                },
+                {
+                    "$ref": "#/texts/156"
+                },
+                {
+                    "$ref": "#/texts/157"
+                },
+                {
+                    "$ref": "#/texts/158"
+                }
+            ],
+            "content_layer": "body",
+            "label": "section_header",
+            "prov": [],
+            "orig": "Looking to Help?",
+            "text": "Looking to Help?",
+            "level": 2
+        },
+        {
+            "self_ref": "#/texts/151",
+            "parent": {
+                "$ref": "#/texts/150"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "",
+            "text": ""
+        },
+        {
+            "self_ref": "#/texts/152",
+            "parent": {
+                "$ref": "#/texts/150"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "If you want to help to develop Python, take a look at the",
+            "text": "If you want to help to develop Python, take a look at the",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/153",
+            "parent": {
+                "$ref": "#/texts/150"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "developer area for further information.",
+            "text": "developer area for further information.",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/154",
+            "parent": {
+                "$ref": "#/texts/150"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "Please note that you don't have to be an expert programmer",
+            "text": "Please note that you don't have to be an expert programmer",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/155",
+            "parent": {
+                "$ref": "#/texts/150"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "to help.  The documentation is just as important as the",
+            "text": "to help.  The documentation is just as important as the",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/156",
+            "parent": {
+                "$ref": "#/texts/150"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "compiler, and still needs plenty of work!",
+            "text": "compiler, and still needs plenty of work!",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/157",
+            "parent": {
+                "$ref": "#/texts/150"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "",
+            "text": ""
+        },
+        {
+            "self_ref": "#/texts/158",
+            "parent": {
+                "$ref": "#/texts/150"
+            },
+            "children": [
+                {
+                    "$ref": "#/texts/159"
+                },
+                {
+                    "$ref": "#/texts/160"
+                },
+                {
+                    "$ref": "#/texts/161"
+                },
+                {
+                    "$ref": "#/texts/162"
+                },
+                {
+                    "$ref": "#/texts/163"
+                },
+                {
+                    "$ref": "#/texts/164"
+                },
+                {
+                    "$ref": "#/texts/165"
+                },
+                {
+                    "$ref": "#/texts/166"
+                },
+                {
+                    "$ref": "#/texts/167"
+                },
+                {
+                    "$ref": "#/texts/168"
+                },
+                {
+                    "$ref": "#/texts/169"
+                },
+                {
+                    "$ref": "#/texts/170"
+                },
+                {
+                    "$ref": "#/texts/171"
+                },
+                {
+                    "$ref": "#/texts/172"
+                },
+                {
+                    "$ref": "#/texts/173"
+                },
+                {
+                    "$ref": "#/texts/174"
+                },
+                {
+                    "$ref": "#/texts/175"
+                },
+                {
+                    "$ref": "#/texts/176"
+                },
+                {
+                    "$ref": "#/texts/177"
+                },
+                {
+                    "$ref": "#/texts/178"
+                },
+                {
+                    "$ref": "#/texts/179"
+                },
+                {
+                    "$ref": "#/texts/180"
+                },
+                {
+                    "$ref": "#/texts/181"
+                },
+                {
+                    "$ref": "#/texts/182"
+                },
+                {
+                    "$ref": "#/texts/183"
+                },
+                {
+                    "$ref": "#/texts/184"
+                },
+                {
+                    "$ref": "#/texts/185"
+                },
+                {
+                    "$ref": "#/texts/186"
+                },
+                {
+                    "$ref": "#/texts/187"
+                },
+                {
+                    "$ref": "#/texts/188"
+                },
+                {
+                    "$ref": "#/texts/189"
+                },
+                {
+                    "$ref": "#/texts/190"
+                },
+                {
+                    "$ref": "#/texts/191"
+                },
+                {
+                    "$ref": "#/texts/192"
+                },
+                {
+                    "$ref": "#/texts/193"
+                },
+                {
+                    "$ref": "#/texts/194"
+                },
+                {
+                    "$ref": "#/texts/195"
+                },
+                {
+                    "$ref": "#/texts/196"
+                },
+                {
+                    "$ref": "#/texts/197"
+                },
+                {
+                    "$ref": "#/texts/198"
+                },
+                {
+                    "$ref": "#/texts/199"
+                },
+                {
+                    "$ref": "#/texts/200"
+                },
+                {
+                    "$ref": "#/texts/201"
+                },
+                {
+                    "$ref": "#/texts/202"
+                },
+                {
+                    "$ref": "#/texts/203"
+                },
+                {
+                    "$ref": "#/texts/204"
+                },
+                {
+                    "$ref": "#/texts/205"
+                },
+                {
+                    "$ref": "#/texts/206"
+                },
+                {
+                    "$ref": "#/texts/207"
+                },
+                {
+                    "$ref": "#/texts/208"
+                },
+                {
+                    "$ref": "#/texts/209"
+                },
+                {
+                    "$ref": "#/texts/210"
+                },
+                {
+                    "$ref": "#/texts/211"
+                },
+                {
+                    "$ref": "#/texts/212"
+                },
+                {
+                    "$ref": "#/texts/213"
+                },
+                {
+                    "$ref": "#/texts/214"
+                },
+                {
+                    "$ref": "#/texts/215"
+                },
+                {
+                    "$ref": "#/texts/216"
+                },
+                {
+                    "$ref": "#/texts/217"
+                },
+                {
+                    "$ref": "#/texts/218"
+                },
+                {
+                    "$ref": "#/texts/219"
+                },
+                {
+                    "$ref": "#/texts/220"
+                },
+                {
+                    "$ref": "#/texts/221"
+                },
+                {
+                    "$ref": "#/texts/222"
+                },
+                {
+                    "$ref": "#/texts/223"
+                },
+                {
+                    "$ref": "#/texts/224"
+                },
+                {
+                    "$ref": "#/texts/225"
+                },
+                {
+                    "$ref": "#/texts/226"
+                },
+                {
+                    "$ref": "#/texts/227"
+                },
+                {
+                    "$ref": "#/texts/228"
+                },
+                {
+                    "$ref": "#/texts/229"
+                },
+                {
+                    "$ref": "#/texts/230"
+                },
+                {
+                    "$ref": "#/texts/231"
+                },
+                {
+                    "$ref": "#/texts/232"
+                },
+                {
+                    "$ref": "#/texts/233"
+                },
+                {
+                    "$ref": "#/texts/234"
+                },
+                {
+                    "$ref": "#/texts/235"
+                }
+            ],
+            "content_layer": "body",
+            "label": "section_header",
+            "prov": [],
+            "orig": "The PSF",
+            "text": "The PSF",
+            "level": 3
+        },
+        {
+            "self_ref": "#/texts/159",
+            "parent": {
+                "$ref": "#/texts/158"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "",
+            "text": ""
+        },
+        {
+            "self_ref": "#/texts/160",
+            "parent": {
+                "$ref": "#/texts/158"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "The Python Software Foundation is the organization behind Python. Become a member of the PSF and help advance the software and our mission.",
+            "text": "The Python Software Foundation is the organization behind Python. Become a member of the PSF and help advance the software and our mission.",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/161",
+            "parent": {
+                "$ref": "#/texts/158"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "",
+            "text": ""
+        },
+        {
+            "self_ref": "#/texts/162",
+            "parent": {
+                "$ref": "#/texts/158"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- About",
+            "text": "- About",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/163",
+            "parent": {
+                "$ref": "#/texts/158"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Applications",
+            "text": "- Applications",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/164",
+            "parent": {
+                "$ref": "#/texts/158"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Quotes",
+            "text": "- Quotes",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/165",
+            "parent": {
+                "$ref": "#/texts/158"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Getting Started",
+            "text": "- Getting Started",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/166",
+            "parent": {
+                "$ref": "#/texts/158"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Help",
+            "text": "- Help",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/167",
+            "parent": {
+                "$ref": "#/texts/158"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Python Brochure",
+            "text": "- Python Brochure",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/168",
+            "parent": {
+                "$ref": "#/texts/158"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Downloads",
+            "text": "- Downloads",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/169",
+            "parent": {
+                "$ref": "#/texts/158"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- All releases",
+            "text": "- All releases",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/170",
+            "parent": {
+                "$ref": "#/texts/158"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Source code",
+            "text": "- Source code",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/171",
+            "parent": {
+                "$ref": "#/texts/158"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Windows",
+            "text": "- Windows",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/172",
+            "parent": {
+                "$ref": "#/texts/158"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- macOS",
+            "text": "- macOS",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/173",
+            "parent": {
+                "$ref": "#/texts/158"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Other Platforms",
+            "text": "- Other Platforms",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/174",
+            "parent": {
+                "$ref": "#/texts/158"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- License",
+            "text": "- License",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/175",
+            "parent": {
+                "$ref": "#/texts/158"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Alternative Implementations",
+            "text": "- Alternative Implementations",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/176",
+            "parent": {
+                "$ref": "#/texts/158"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Documentation",
+            "text": "- Documentation",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/177",
+            "parent": {
+                "$ref": "#/texts/158"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Docs",
+            "text": "- Docs",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/178",
+            "parent": {
+                "$ref": "#/texts/158"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Audio/Visual Talks",
+            "text": "- Audio/Visual Talks",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/179",
+            "parent": {
+                "$ref": "#/texts/158"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Beginner's Guide",
+            "text": "- Beginner's Guide",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/180",
+            "parent": {
+                "$ref": "#/texts/158"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Developer's Guide",
+            "text": "- Developer's Guide",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/181",
+            "parent": {
+                "$ref": "#/texts/158"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- FAQ",
+            "text": "- FAQ",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/182",
+            "parent": {
+                "$ref": "#/texts/158"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Non-English Docs",
+            "text": "- Non-English Docs",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/183",
+            "parent": {
+                "$ref": "#/texts/158"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- PEP Index",
+            "text": "- PEP Index",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/184",
+            "parent": {
+                "$ref": "#/texts/158"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Python Books",
+            "text": "- Python Books",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/185",
+            "parent": {
+                "$ref": "#/texts/158"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Python Essays",
+            "text": "- Python Essays",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/186",
+            "parent": {
+                "$ref": "#/texts/158"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Community",
+            "text": "- Community",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/187",
+            "parent": {
+                "$ref": "#/texts/158"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Diversity",
+            "text": "- Diversity",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/188",
+            "parent": {
+                "$ref": "#/texts/158"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Mailing Lists",
+            "text": "- Mailing Lists",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/189",
+            "parent": {
+                "$ref": "#/texts/158"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- IRC",
+            "text": "- IRC",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/190",
+            "parent": {
+                "$ref": "#/texts/158"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Forums",
+            "text": "- Forums",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/191",
+            "parent": {
+                "$ref": "#/texts/158"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- PSF Annual Impact Report",
+            "text": "- PSF Annual Impact Report",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/192",
+            "parent": {
+                "$ref": "#/texts/158"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Python Conferences",
+            "text": "- Python Conferences",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/193",
+            "parent": {
+                "$ref": "#/texts/158"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Special Interest Groups",
+            "text": "- Special Interest Groups",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/194",
+            "parent": {
+                "$ref": "#/texts/158"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Python Logo",
+            "text": "- Python Logo",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/195",
+            "parent": {
+                "$ref": "#/texts/158"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Python Wiki",
+            "text": "- Python Wiki",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/196",
+            "parent": {
+                "$ref": "#/texts/158"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Code of Conduct",
+            "text": "- Code of Conduct",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/197",
+            "parent": {
+                "$ref": "#/texts/158"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Community Awards",
+            "text": "- Community Awards",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/198",
+            "parent": {
+                "$ref": "#/texts/158"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Get Involved",
+            "text": "- Get Involved",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/199",
+            "parent": {
+                "$ref": "#/texts/158"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Shared Stories",
+            "text": "- Shared Stories",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/200",
+            "parent": {
+                "$ref": "#/texts/158"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Success Stories",
+            "text": "- Success Stories",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/201",
+            "parent": {
+                "$ref": "#/texts/158"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Arts",
+            "text": "- Arts",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/202",
+            "parent": {
+                "$ref": "#/texts/158"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Business",
+            "text": "- Business",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/203",
+            "parent": {
+                "$ref": "#/texts/158"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Education",
+            "text": "- Education",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/204",
+            "parent": {
+                "$ref": "#/texts/158"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Engineering",
+            "text": "- Engineering",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/205",
+            "parent": {
+                "$ref": "#/texts/158"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Government",
+            "text": "- Government",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/206",
+            "parent": {
+                "$ref": "#/texts/158"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Scientific",
+            "text": "- Scientific",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/207",
+            "parent": {
+                "$ref": "#/texts/158"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Software Development",
+            "text": "- Software Development",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/208",
+            "parent": {
+                "$ref": "#/texts/158"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- News",
+            "text": "- News",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/209",
+            "parent": {
+                "$ref": "#/texts/158"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Python News",
+            "text": "- Python News",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/210",
+            "parent": {
+                "$ref": "#/texts/158"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- PSF Newsletter",
+            "text": "- PSF Newsletter",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/211",
+            "parent": {
+                "$ref": "#/texts/158"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- PSF News",
+            "text": "- PSF News",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/212",
+            "parent": {
+                "$ref": "#/texts/158"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- PyCon US News",
+            "text": "- PyCon US News",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/213",
+            "parent": {
+                "$ref": "#/texts/158"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- News from the Community",
+            "text": "- News from the Community",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/214",
+            "parent": {
+                "$ref": "#/texts/158"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Events",
+            "text": "- Events",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/215",
+            "parent": {
+                "$ref": "#/texts/158"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Python Events",
+            "text": "- Python Events",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/216",
+            "parent": {
+                "$ref": "#/texts/158"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- User Group Events",
+            "text": "- User Group Events",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/217",
+            "parent": {
+                "$ref": "#/texts/158"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Python Events Archive",
+            "text": "- Python Events Archive",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/218",
+            "parent": {
+                "$ref": "#/texts/158"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- User Group Events Archive",
+            "text": "- User Group Events Archive",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/219",
+            "parent": {
+                "$ref": "#/texts/158"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Submit an Event",
+            "text": "- Submit an Event",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/220",
+            "parent": {
+                "$ref": "#/texts/158"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Contributing",
+            "text": "- Contributing",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/221",
+            "parent": {
+                "$ref": "#/texts/158"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Developer's Guide",
+            "text": "- Developer's Guide",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/222",
+            "parent": {
+                "$ref": "#/texts/158"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Issue Tracker",
+            "text": "- Issue Tracker",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/223",
+            "parent": {
+                "$ref": "#/texts/158"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- python-dev list",
+            "text": "- python-dev list",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/224",
+            "parent": {
+                "$ref": "#/texts/158"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Core Mentorship",
+            "text": "- Core Mentorship",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/225",
+            "parent": {
+                "$ref": "#/texts/158"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Report a Security Issue",
+            "text": "- Report a Security Issue",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/226",
+            "parent": {
+                "$ref": "#/texts/158"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "",
+            "text": ""
+        },
+        {
+            "self_ref": "#/texts/227",
+            "parent": {
+                "$ref": "#/texts/158"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Help &amp; General Contact",
+            "text": "- Help &amp; General Contact",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/228",
+            "parent": {
+                "$ref": "#/texts/158"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Diversity Initiatives",
+            "text": "- Diversity Initiatives",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/229",
+            "parent": {
+                "$ref": "#/texts/158"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Submit Website Bug",
+            "text": "- Submit Website Bug",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/230",
+            "parent": {
+                "$ref": "#/texts/158"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "- Status",
+            "text": "- Status",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/231",
+            "parent": {
+                "$ref": "#/texts/158"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "",
+            "text": ""
+        },
+        {
+            "self_ref": "#/texts/232",
+            "parent": {
+                "$ref": "#/texts/158"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "Copyright \u00ac\u00a92001-2025.",
+            "text": "Copyright \u00ac\u00a92001-2025.",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/233",
+            "parent": {
+                "$ref": "#/texts/158"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "\u00ac\u2020Python Software Foundation",
+            "text": "\u00ac\u2020Python Software Foundation",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/234",
+            "parent": {
+                "$ref": "#/texts/158"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "\u00ac\u2020Legal Statements",
+            "text": "\u00ac\u2020Legal Statements",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        },
+        {
+            "self_ref": "#/texts/235",
+            "parent": {
+                "$ref": "#/texts/158"
+            },
+            "children": [],
+            "content_layer": "body",
+            "label": "paragraph",
+            "prov": [],
+            "orig": "\u00ac\u2020Privacy Notice",
+            "text": "\u00ac\u2020Privacy Notice",
+            "formatting": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "script": "baseline"
+            }
+        }
+    ],
+    "pictures": [],
+    "tables": [],
+    "key_value_items": [],
+    "form_items": [],
+    "pages": {}
+}
